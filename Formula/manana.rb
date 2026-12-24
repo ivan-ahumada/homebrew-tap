@@ -1,8 +1,8 @@
 class Manana < Formula
   desc "Todo list for the terminal"
   homepage "https://github.com/Ivan-Ahumada/homebrew-tap"
-  url "https://github.com/Ivan-Ahumada/homebrew-tap/releases/download/v0.2.0/manana-0.2.0.tar.gz"
-  sha256 "0e13e9a1533a60e8f98993355b9d637ea832f15ff320b2a02379a13fc945e97d"
+  url "https://github.com/Ivan-Ahumada/homebrew-tap/releases/download/v0.3.0/manana-0.3.0.tar.gz"
+  sha256 "aa2ee6a2159d618762f04e7dc8b398e779dd3717227d823333f5ed9823d89a60"
   license :cannot_represent
 
   depends_on arch: :arm64
