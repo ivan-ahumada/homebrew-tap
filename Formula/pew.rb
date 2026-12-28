@@ -1,8 +1,8 @@
 class Pew < Formula
   desc "Todo list for the terminal"
   homepage "https://github.com/Ivan-Ahumada/homebrew-tap"
-  url "https://github.com/Ivan-Ahumada/homebrew-tap/releases/download/v0.4.0/pew-0.4.0.tar.gz"
-  sha256 "24158b41940211a90b1add8c0c5afcf2b59ccc2a9e2ace82befec216c3ef68b2"
+  url "https://github.com/Ivan-Ahumada/homebrew-tap/releases/download/v0.5.0/pew-0.5.0.tar.gz"
+  sha256 "8bb1f17cffee368573afa25e480f011f12f16e965aa9a3fbafb84fd6fbfeb654"
   version_scheme 1
   license :cannot_represent
 
@@ -16,7 +16,7 @@ class Pew < Formula
 
   def caveats
     <<~EOS
-      pew 0.4.0 cannot read events containing the P0 priority from 0.5.1.
+      pew 0.5.0 cannot read events containing the P0 priority from 0.5.1.
       Some tasks or changes may not appear. Back up your task folder;
       the original log remains on disk.
     EOS

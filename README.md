@@ -36,8 +36,8 @@ Your tasks stay on your Mac, in the folder `~/.local/share/pew`. To keep them so
 
 ## Update
 
-pew has been rolled back to 0.4.0. If you used 0.5.1's P0 priority, back up your
-task folder before updating: 0.4.0 cannot read events containing P0, so some
+If you used 0.5.1's P0 priority, back up your task folder before updating:
+0.5.0 cannot read events containing P0, so some
 tasks or changes may not appear. Your original log remains on disk.
 
 ```sh
