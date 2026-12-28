@@ -1,8 +1,8 @@
 class Pew < Formula
   desc "Todo list for the terminal"
   homepage "https://github.com/Ivan-Ahumada/homebrew-tap"
-  url "https://github.com/Ivan-Ahumada/homebrew-tap/releases/download/v0.5.0/pew-0.5.0.tar.gz"
-  sha256 "8bb1f17cffee368573afa25e480f011f12f16e965aa9a3fbafb84fd6fbfeb654"
+  url "https://github.com/Ivan-Ahumada/homebrew-tap/releases/download/v0.5.1/pew-0.5.1.tar.gz"
+  sha256 "13c28fe02cfe1c8b18ac4e2621ffeb8450a32bce0c8c14c89e1f6e9a92c41066"
   license :cannot_represent
 
   depends_on arch: :arm64
